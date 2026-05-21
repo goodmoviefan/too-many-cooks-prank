@@ -1,4 +1,4 @@
-This directory contains the too many cooks prank posters and thumbnails.
+This directory contains the too many cooks prank posters, thumbnails and scripts.
 ___
 
 Save the script files with .ps1 extension. These are powershell scripts so only work with Windows.
