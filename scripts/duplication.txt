@@ -1,0 +1,1 @@
+for ($s=1; $s -le 4; $s++) { for ($e=1; $e -le 15; $e++) { Copy-Item "Too Many Cooks.mkv" ("Too Many Cooks - S{0:D2}E{1:D2}.mkv" -f $s, $e) } }
